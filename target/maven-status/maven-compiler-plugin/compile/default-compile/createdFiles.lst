@@ -1,0 +1,13 @@
+com\irwin\infeksius\model\WeightedRule.class
+com\irwin\infeksius\repository\RuleRepository.class
+com\irwin\infeksius\ui\WeightedFrame.class
+com\irwin\infeksius\model\FaktaType.class
+com\irwin\infeksius\ui\RuleBasedFrame.class
+com\irwin\infeksius\repository\FaktaRepository.class
+com\irwin\infeksius\repository\WeightedRuleRepository.class
+com\irwin\infeksius\service\WeightedInferenceService.class
+com\irwin\infeksius\ui\MainFrame.class
+com\irwin\infeksius\service\ForwardChainingService.class
+com\irwin\infeksius\Main.class
+com\irwin\infeksius\model\Rule.class
+com\irwin\infeksius\model\Fakta.class
